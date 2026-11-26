@@ -18,13 +18,13 @@
 
 ## `$ whoami`
 
-Sou desenvolvedor de software e entusiasta de tecnologia, com interesse em criar soluções que automatizam processos, conectam sistemas e resolvem problemas reais.
+I am a Software Developer passionate about building solutions that automate workflows, integrate systems, and solve real-world business and engineering problems.
 
-No meu dia a dia, exploro desenvolvimento de aplicações, automação de engenharia e integração com ferramentas técnicas. Também gosto de aprender sobre inteligência artificial aplicada ao desenvolvimento, infraestrutura em nuvem e práticas de DevOps.
+In my daily work, I focus on application development, engineering process automation, and integration with specialized technical tools. I also continuously explore AI-assisted development, cloud infrastructure, and DevOps practices.
 
-- **Desenvolvimento:** aplicações desktop e web, lógica de negócio e integração de sistemas.
-- **Automação:** simplificação de tarefas e fluxos de trabalho de engenharia.
-- **Exploração contínua:** IA aplicada ao desenvolvimento, cloud, infraestrutura como código e DevOps.
+- **Software Development:** Desktop and web applications, business logic, and system integration.
+- **Process Automation:** Streamlining repetitive tasks and complex engineering workflows.
+- **Continuous Exploration:** Applied AI in software development, cloud computing, Infrastructure as Code (IaC), and DevOps.
 
 > `code` · `automate` · `learn` · `repeat`
 
@@ -32,17 +32,17 @@ No meu dia a dia, exploro desenvolvimento de aplicações, automação de engenh
 
 <div align="center">
 
-**Desenvolvimento**
+**Development**
 
 <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,html,css,blazor&theme=dark" alt="C#, .NET, Java, Spring, HTML, CSS and Blazor" />
 
-**Ferramentas e tecnologias**
+**Tools & Infrastructure**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,terraform,docker,linux,azure&theme=dark" alt="Git, GitHub, VS Code, Terraform, Docker, Linux and Azure" />
 
 </div>
 
-<sub>Stack em evolução: os ícones representam tecnologias com as quais trabalho ou que fazem parte dos meus estudos; não indicam, por si só, domínio profissional de todas elas.</sub>
+<sub>Core technologies and tools used across my professional projects and ongoing technical exploration.</sub>
 
 ## `$ featured-projects`
 
@@ -50,36 +50,36 @@ No meu dia a dia, exploro desenvolvimento de aplicações, automação de engenh
   <tr>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/GabrielZGT">SAMDE</a></h3>
-      Aplicação desktop para automação de processos de engenharia, com geração de documentos e integração com ferramentas como ZWCAD e Excel.
+      Desktop application for engineering process automation, featuring automated document generation and integration with tools like ZWCAD and Excel.
       <br/><br/>
       <sub>C# · .NET 8 · WPF · Excel · ZWCAD</sub>
     </td>
     <td width="33%" valign="top">
       <h3>PadMounted CPQ (PRJ52)</h3>
-      Plataforma web para cálculos e otimização de transformadores, com parâmetros técnicos, filtros e comparação de resultados.
+      Web platform for power transformer calculations and optimization, including technical parameter filtering and result comparison.
       <br/><br/>
-      <sub>C# · .NET 9 · Blazor · Cálculos de engenharia</sub>
+      <sub>C# · .NET 9 · Blazor · Engineering Calculations</sub>
     </td>
     <td width="33%" valign="top">
       <h3>TVC Control</h3>
-      Desenvolvimento de funcionalidades para controle operacional, configuração de modos de operação e parâmetros de medição.
+      Development of operational control features, operation mode configurations, and measurement parameters.
       <br/><br/>
-      <sub>C# · .NET · Controle · Automação</sub>
+      <sub>C# · .NET · Control Systems · Automation</sub>
     </td>
   </tr>
 </table>
 
-<sub>Alguns projetos estão ligados a ambientes profissionais e podem não ter repositórios públicos. As descrições são mantidas em nível geral para não expor detalhes internos.</sub>
+<sub>Note: Some projects are tied to proprietary corporate environments and do not have public repositories. Descriptions are kept at a high level to respect confidentiality.</sub>
 
 ## `$ interests`
 
-| Área | O que me interessa |
+| Area | Focus |
 |:--|:--|
-| **Software Engineering** | Aplicações, APIs, arquitetura e boas práticas |
-| **AI & Developer Tools** | IA aplicada ao desenvolvimento e automação de tarefas |
-| **Cloud & Infrastructure** | Cloud, containers e infraestrutura como código |
-| **DevOps** | CI/CD, automação de entrega e confiabilidade |
-| **System Integration** | Conectar aplicações, dados e ferramentas técnicas |
+| **Software Engineering** | Applications, APIs, clean architecture, and best practices |
+| **AI & Developer Tools** | AI-driven development and task automation |
+| **Cloud & Infrastructure** | Cloud environments, containers, and Infrastructure as Code |
+| **DevOps** | CI/CD pipelines, delivery automation, and system reliability |
+| **System Integration** | Connecting applications, data sources, and engineering tools |
 
 ## `$ github-activity`
 
@@ -94,13 +94,13 @@ No meu dia a dia, exploro desenvolvimento de aplicações, automação de engenh
 
 <div align="center">
 
-**Vamos conversar sobre tecnologia?**
+**Let's talk about technology!**
 
 <a href="https://www.linkedin.com/in/gabriel-filipe-silveira/">LinkedIn</a> ·
 <a href="https://github.com/GabrielZGT">GitHub</a> ·
-<a href="mailto:gabrielfilsilveiratech@gmail.com">E-mail</a>
+<a href="mailto:gabrielfilsilveiratech@gmail.com">Email</a>
 
-<sub>Sempre curioso. Sempre aprendendo.</sub>
+<sub>Always curious. Always learning.</sub>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1687D9,100:0B1020&height=80&section=footer" alt="" />
 
